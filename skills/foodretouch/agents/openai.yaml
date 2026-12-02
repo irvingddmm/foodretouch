@@ -1,0 +1,7 @@
+interface:
+  display_name: "高端餐饮菜单菜品修图"
+  short_description: "智能匹配大菜或点心，先建议风格与布景，再制作横版菜单图"
+  default_prompt: "使用 $foodretouch 将我上传的菜品处理成横屏4:3、2K菜单标准图，保留菜品与器皿并消除器皿强反光。"
+
+policy:
+  allow_implicit_invocation: true
